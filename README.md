@@ -1,0 +1,2 @@
+# bkd1TypeScript
+bkd1TypeScriptsam8nov2025
